@@ -1,14 +1,11 @@
-TO DO
-\n
+TO DO<br>
+Gráficos<br>
+Comparativo<br>
 
 
 
 
 
-
-
-
-\n
-Dívida técnica
-\n
+<br>
+DÍVIDA TÉCNICA <br>
 Botar R$ na frente dos valores na página de moedas
