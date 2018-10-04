@@ -1,4 +1,5 @@
 TO DO
+\n
 
 
 
@@ -7,7 +8,7 @@ TO DO
 
 
 
-
-
+\n
 Dívida técnica
+\n
 Botar R$ na frente dos valores na página de moedas
